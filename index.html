@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visualisasi Interaktif Bab 4 — Prediksi Stres Keuangan Generasi Z (XAI)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="ambient-canvas" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <!-- Header -->
+    <header class="glass-panel hero-header">
+      <div class="hero-top">
+      </div>
+      <h1 class="hero-title">
+        Pengembangan dan Evaluasi Model Machine Learning untuk Prediksi Tingkat Stres Keuangan pada Generasi Z dengan
+        Explainable Artificial Intelligence
+      </h1>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" aria-label="Ringkasan Metrik Penelitian">
+      <article class="glass-panel kpi-card">
+        <span class="kpi-label">Dataset Responden</span>
+        <span class="kpi-value">123</span>
+        <span class="kpi-note">0 Missing Values, 0 Duplikat (98 Latih / 25 Uji)</span>
+      </article>
+      <article class="glass-panel kpi-card">
+        <span class="kpi-label">Model Terbaik (Data Uji)</span>
+        <span class="kpi-value accent">XGBoost</span>
+        <span class="kpi-note">Optimized via Optuna TPE (30 Trials)</span>
+      </article>
+      <article class="glass-panel kpi-card">
+        <span class="kpi-label">MAE &amp; RMSE Data Uji</span>
+        <span class="kpi-value">0.5749 / 0.7418</span>
+        <span class="kpi-note">Kesalahan prediksi terendah dari 3 model</span>
+      </article>
+      <article class="glass-panel kpi-card">
+        <span class="kpi-label">Determinasi (R²) &amp; Fitur Utama</span>
+        <span class="kpi-value">45.75% / PP</span>
+        <span class="kpi-note">PayLater &amp; Pinjol (mean |SHAP| +0.36)</span>
+      </article>
+    </section>
+
+    <!-- Sticky Navigation -->
+    <nav class="glass-panel nav-bar" aria-label="Navigasi Bab 4">
+      <div class="nav-tabs">
+        <button class="nav-btn active" data-target="sec-41">4.1 Data &amp; Statistik</button>
+        <button class="nav-btn" data-target="sec-42">4.2 Exploratory Data Analysis</button>
+        <button class="nav-btn" data-target="sec-43">4.3–4.4 Pemodelan &amp; Evaluasi</button>
+        <button class="nav-btn" data-target="sec-45">4.5 Interpretasi XAI (SHAP)</button>
+        <button class="nav-btn" data-target="all">Tampilkan Semua</button>
+      </div>
+    </nav>
+
+    <!-- SECTION 4.1 -->
+    <section id="sec-41" class="section-block active">
+      <div class="glass-panel section-header">
+        <span class="section-kicker">Sub-Bab 4.1</span>
+        <h2 class="section-title">Hasil Pengolahan Data, Profil SES, dan Statistik Deskriptif</h2>
+        <p class="section-desc">Ringkasan kelengkapan 123 responden Generasi Z, latar belakang Socioeconomic Status
+          (SES) sebagai konteks deskriptif, serta statistik deskriptif lima konstruk komposit Likert (1–5).</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Statistik Deskriptif Konstruk Penelitian</h3>
+            <span class="chart-fig">Gambar 4.2</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Menampilkan rata-rata dan simpangan baku skor komposit LK, GF, PP, MK, dan
+              SK dari 123 responden.</div>
+            <div><strong>Tujuan:</strong> Mengetahui kecenderungan pusat dan sebaran variasi jawaban responden sebelum
+              pemodelan.</div>
+          </div>
+          <div id="chart-desc-bar" class="plot-container"></div>
+        </article>
+
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Profil Demografi &amp; Socioeconomic Status (SES)</h3>
+            <span class="chart-fig">Konteks Responden</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Distribusi kategori demografi responden (tidak digunakan sebagai fitur
+              prediktor ML).</div>
+            <div><strong>Tujuan:</strong> Memberikan gambaran latar belakang sosial ekonomi Generasi Z pada sampel
+              penelitian.</div>
+          </div>
+          <div class="chart-controls">
+            <label for="ses-select" style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Atribut
+              SES:</label>
+            <select id="ses-select" class="select-glass">
+              <option value="tahun">Tahun Kelahiran</option>
+              <option value="gender">Jenis Kelamin</option>
+              <option value="kesibukan">Kesibukan / Kegiatan</option>
+              <option value="pendapatan">Pendapatan / Uang Saku Bulanan</option>
+            </select>
+          </div>
+          <div id="chart-ses" class="plot-container"></div>
+        </article>
+      </div>
+
+      <article class="glass-panel chart-card">
+        <div class="chart-head">
+          <h3 class="chart-title">Tabel Ringkasan Statistik Deskriptif (N = 123)</h3>
+          <span class="chart-fig">Gambar 4.2</span>
+        </div>
+        <div class="table-wrap">
+          <table class="clean-table" id="table-desc-stats">
+            <thead>
+              <tr>
+                <th>Variabel</th>
+                <th>Count</th>
+                <th>Mean</th>
+                <th>Std</th>
+                <th>Min</th>
+                <th>25% (Q1)</th>
+                <th>50% (Median)</th>
+                <th>75% (Q3)</th>
+                <th>Max</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 4.2 -->
+    <section id="sec-42" class="section-block">
+      <div class="glass-panel section-header">
+        <span class="section-kicker">Sub-Bab 4.2</span>
+        <h2 class="section-title">Exploratory Data Analysis (EDA)</h2>
+        <p class="section-desc">Eksplorasi pola sebaran data, deteksi nilai ekstrem, kekuatan korelasi linear
+          antarvariabel, dan arah hubungan setiap prediktor terhadap Stres Keuangan (SK).</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Distribusi Frekuensi (Histogram)</h3>
+            <span class="chart-fig">Gambar 4.3a</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Pola sebaran frekuensi skor komposit Likert untuk masing-masing variabel
+              penelitian.</div>
+            <div><strong>Tujuan:</strong> Mengamati kemencengan distribusi dan konsentrasi jawaban responden pada tiap
+              konstruk.</div>
+          </div>
+          <div class="chart-controls">
+            <label for="hist-var-select" style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Pilih
+              Variabel:</label>
+            <select id="hist-var-select" class="select-glass">
+              <option value="LK">Literasi Keuangan (LK)</option>
+              <option value="GF">Gaya Hidup &amp; FoMO (GF)</option>
+              <option value="PP">Penggunaan PayLater &amp; Pinjol (PP)</option>
+              <option value="MK">Manajemen Keuangan (MK)</option>
+              <option value="SK">Stres Keuangan (SK)</option>
+            </select>
+          </div>
+          <div id="chart-histogram" class="plot-container"></div>
+        </article>
+
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Deteksi Sebaran &amp; Outlier (Boxplot)</h3>
+            <span class="chart-fig">Gambar 4.3b</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Perbandingan median, rentang antarkuartil (IQR), dan whisker kelima
+              variabel secara berdampingan.</div>
+            <div><strong>Tujuan:</strong> Mengidentifikasi potensi nilai ekstrem tanpa langsung menghapus data secara
+              sepihak.</div>
+          </div>
+          <div id="chart-boxplot" class="plot-container"></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Matriks Korelasi Pearson Antarvariabel</h3>
+            <span class="chart-fig">Gambar 4.4</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Koefisien korelasi linear Pearson antar lima variabel; PP memiliki
+              korelasi positif tertinggi terhadap SK (+0.747).</div>
+            <div><strong>Tujuan:</strong> Mengukur kekuatan dan arah hubungan statistik linear antarvariabel pada
+              sampel.</div>
+          </div>
+          <div id="chart-corr-heatmap" class="plot-container tall"></div>
+        </article>
+
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Scatter Plot Prediktor terhadap Stres Keuangan (SK)</h3>
+            <span class="chart-fig">Gambar 4.5</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Sebaran titik observasi dan garis tren regresi linear antara setiap
+              prediktor dengan skor SK.</div>
+            <div><strong>Tujuan:</strong> Memvisualisasikan arah hubungan linear positif (GF, PP) dan negatif (LK, MK)
+              terhadap SK.</div>
+          </div>
+          <div class="chart-controls">
+            <label for="scatter-var-select"
+              style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Prediktor (Sumbu X):</label>
+            <select id="scatter-var-select" class="select-glass">
+              <option value="PP">Penggunaan PayLater &amp; Pinjol (PP) vs SK</option>
+              <option value="GF">Gaya Hidup &amp; FoMO (GF) vs SK</option>
+              <option value="LK">Literasi Keuangan (LK) vs SK</option>
+              <option value="MK">Manajemen Keuangan (MK) vs SK</option>
+            </select>
+          </div>
+          <div id="chart-scatter" class="plot-container tall"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4.3 & 4.4 -->
+    <section id="sec-43" class="section-block">
+      <div class="glass-panel section-header">
+        <span class="section-kicker">Sub-Bab 4.3 &amp; 4.4</span>
+        <h2 class="section-title">Hasil Pemodelan, Optimasi Hyperparameter, dan Evaluasi Data Uji</h2>
+        <p class="section-desc">Perbandingan performa CatBoost, XGBoost, dan LightGBM pada tahap Baseline (5-Fold CV),
+          sesudah optimasi Optuna TPE, hingga pengujian independen pada 25 Data Uji.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Perbandingan Baseline vs Optimasi Optuna (5-Fold CV MAE)</h3>
+            <span class="chart-fig">Gambar 4.7 &amp; 4.8</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Penurunan nilai MAE Cross-Validation pada data latih setelah 30 percobaan
+              Optuna TPE.</div>
+            <div><strong>Tujuan:</strong> Membuktikan efektivitas tuning hyperparameter dalam menekan kesalahan prediksi
+              pada data latih.</div>
+          </div>
+          <div id="chart-cv-optuna" class="plot-container"></div>
+        </article>
+
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">Evaluasi Akhir Model Teroptimasi pada Data Uji (20%)</h3>
+            <span class="chart-fig">Gambar 4.9</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Perbandingan MAE, RMSE, dan R² pada 25 Data Uji; XGBoost Optimized
+              mencatat performa terbaik.</div>
+            <div><strong>Tujuan:</strong> Menentukan model regresi terbaik untuk diinterpretasikan lebih lanjut
+              menggunakan XAI (SHAP).</div>
+          </div>
+          <div id="chart-test-eval" class="plot-container"></div>
+        </article>
+      </div>
+
+      <article class="glass-panel chart-card">
+        <div class="chart-head">
+          <h3 class="chart-title">Perbandingan Nilai Aktual vs Prediksi pada 25 Data Uji</h3>
+          <span class="chart-fig">Gambar 4.10</span>
+        </div>
+        <div class="chart-meta-box">
+          <div><strong>Penjelasan:</strong> Kurva prediksi ketiga model teroptimasi dibandingkan skor aktual SK pada
+            indeks Data Uji 0–24 (klik legend untuk filter model).</div>
+          <div><strong>Tujuan:</strong> Mengevaluasi kedekatan pola prediksi model terhadap fluktuasi nilai aktual
+            responden uji.</div>
+        </div>
+        <div id="chart-actual-pred" class="plot-container tall"></div>
+      </article>
+
+      <article class="glass-panel chart-card">
+        <div class="chart-head">
+          <h3 class="chart-title">Ringkasan Metrik Evaluasi Data Uji</h3>
+          <span class="chart-fig">Gambar 4.9</span>
+        </div>
+        <div class="table-wrap">
+          <table class="clean-table" id="table-test-eval">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>MAE_Test (Utama)</th>
+                <th>RMSE_Test</th>
+                <th>R²_Test</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 4.5 -->
+    <section id="sec-45" class="section-block">
+      <div class="glass-panel section-header">
+        <span class="section-kicker">Sub-Bab 4.5</span>
+        <h2 class="section-title">Interpretasi Model Menggunakan XAI dengan SHAP (XGBoost Optimized)</h2>
+        <p class="section-desc">Penjelasan transparansi keputusan model terbaik secara global (peringkat kepentingan
+          &amp; distribusi arah pengaruh) serta secara lokal pada tingkat individu responden.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">SHAP Feature Importance (Global)</h3>
+            <span class="chart-fig">Gambar 4.11</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Peringkat rata-rata kontribusi absolut SHAP: PP (+0.36), MK (+0.21), GF
+              (+0.11), dan LK (+0.09).</div>
+            <div><strong>Tujuan:</strong> Mengidentifikasi variabel yang paling dominan memengaruhi prediksi tingkat
+              stres keuangan.</div>
+          </div>
+          <div id="chart-shap-bar" class="plot-container"></div>
+        </article>
+
+        <article class="glass-panel chart-card">
+          <div class="chart-head">
+            <h3 class="chart-title">SHAP Beeswarm Plot (Distribusi &amp; Arah Pengaruh)</h3>
+            <span class="chart-fig">Gambar 4.12</span>
+          </div>
+          <div class="chart-meta-box">
+            <div><strong>Penjelasan:</strong> Sebaran nilai SHAP tiap observasi dengan gradasi warna nilai fitur (Biru =
+              Rendah, Merah = Tinggi).</div>
+            <div><strong>Tujuan:</strong> Menunjukkan arah pengaruh fitur (PP dan GF tinggi mendorong SK naik; MK tinggi
+              menurunkan SK).</div>
+          </div>
+          <div id="chart-shap-beeswarm" class="plot-container"></div>
+        </article>
+      </div>
+
+      <article class="glass-panel chart-card">
+        <div class="chart-head">
+          <h3 class="chart-title">SHAP Waterfall Plot (Interpretasi Keputusan Lokal)</h3>
+          <span class="chart-fig">Gambar 4.13</span>
+        </div>
+        <div class="chart-meta-box">
+          <div><strong>Penjelasan:</strong> Akumulasi kontribusi positif/negatif tiap fitur dari nilai dasar E[f(X)] =
+            3.006 menuju skor prediksi akhir individu f(x).</div>
+          <div><strong>Tujuan:</strong> Menjelaskan alasan spesifik di balik prediksi stres keuangan untuk satu
+            responden secara transparan.</div>
+        </div>
+        <div class="chart-controls">
+          <label for="waterfall-select" style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Pilih
+            Observasi Responden:</label>
+          <select id="waterfall-select" class="select-glass"></select>
+        </div>
+        <div id="chart-shap-waterfall" class="plot-container tall"></div>
+      </article>
+    </section>
+
+    <footer class="glass-panel app-footer">
+      Skripsi Program Studi Teknik Informatika — Universitas Krisnadwipayana Jakarta (2026)
+    </footer>
+  </main>
+
+  <script src="data/bab4_results.js"></script>
+  <script src="js/charts_eda.js"></script>
+  <script src="js/charts_modeling.js"></script>
+  <script src="js/charts_shap.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+id,tahun,gender,kesibukan,pendapatan,LK,GF,PP,MK,SK
+1,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.0,3.0,4.75,4.25,4.6
+2,2001 - 2004,Perempuan,Freelance,3 - 5jt,4.0,4.0,3.5,2.0,3.8
+3,2001 - 2004,Perempuan,Lagi cari kerja,3 - 5jt,3.5,2.5,1.0,4.0,1.2
+4,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.5,2.25,4.5,1.25,4.6
+5,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,4.75,2.5,1.0,4.75,1.4
+6,2001 - 2004,Perempuan,Pelajar / mahasiswa,Diatas 5jt,4.25,2.5,1.0,4.0,2.0
+7,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.5,1.5,1.0,4.0,1.6
+8,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.5,2.0,1.5,3.25,2.6
+9,2001 - 2004,Perempuan,Lagi cari kerja,3 - 5jt,3.75,2.5,1.5,3.25,2.4
+10,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.5,2.75,3.75,2.5,4.0
+11,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,3.5,1.75,1.0,3.75,1.6
+12,2001 - 2004,Laki - laki,Pelajar / mahasiswa,1 - 3jt,4.25,3.0,1.0,5.0,3.8
+13,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.25,2.75,3.0,3.0,3.2
+14,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,4.5,2.75,1.75,4.0,2.2
+15,2001 - 2004,Perempuan,karyawan full time,1 - 3jt,3.0,1.5,1.0,3.25,2.0
+16,1997 - 2000,Laki - laki,Freelance,1 - 3jt,4.5,2.25,2.0,3.5,2.0
+17,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,4.25,1.0,1.5,4.0,1.0
+18,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,4.0,3.0,2.0,4.0,2.8
+19,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,4.25,2.75,1.75,4.0,1.8
+20,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,4.0,2.5,1.0,4.25,2.0
+21,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,3.5,1.25,1.0,3.75,3.2
+22,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,3.75,3.25,1.0,3.5,2.6
+23,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,5.0,2.5,1.25,5.0,2.8
+24,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.75,2.5,2.0,3.5,1.6
+25,2001 - 2004,Laki - laki,Lagi cari kerja,1 - 3jt,3.75,2.0,1.75,4.0,2.8
+26,2001 - 2004,Laki - laki,Freelance,3 - 5jt,4.25,2.25,2.0,4.5,2.2
+27,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.5,1.5,1.25,4.0,2.2
+28,2005 - 2008,Laki - laki,karyawan full time,Diatas 5jt,4.0,2.0,1.75,4.5,2.4
+29,2001 - 2004,Perempuan,karyawan full time,1 - 3jt,3.25,4.0,4.0,2.5,3.2
+30,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,4.0,2.0,1.0,4.5,2.4
+31,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,3.0,4.0,3.25,2.5,4.2
+32,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,3.0,4.0,3.25,2.5,4.2
+33,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.25,2.0,1.0,3.75,1.6
+34,2001 - 2004,Perempuan,Freelance,1 - 3jt,4.0,1.0,1.0,5.0,1.8
+35,2001 - 2004,Perempuan,Lagi cari kerja,Di bawah 1jt,2.5,3.75,4.0,2.0,3.8
+36,2001 - 2004,Laki - laki,Freelance,1 - 3jt,2.75,4.25,4.25,1.5,3.6
+37,2001 - 2004,Laki - laki,Freelance,1 - 3jt,2.75,4.25,4.25,1.5,3.6
+38,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,1.75,4.25,4.25,1.75,4.2
+39,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,2.0,4.5,5.0,2.25,3.4
+40,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,2.0,2.75,5.0,1.5,3.2
+41,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,2.25,3.0,4.0,2.5,3.4
+42,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.0,4.25,4.0,2.25,3.2
+43,2005 - 2008,Laki - laki,Pelajar / mahasiswa,1 - 3jt,4.0,2.75,2.5,2.25,3.4
+44,2001 - 2004,Laki - laki,Pelajar / mahasiswa,1 - 3jt,3.25,2.5,2.75,2.5,3.4
+45,2005 - 2008,Laki - laki,karyawan full time,1 - 3jt,3.0,2.25,3.25,2.25,3.8
+46,2001 - 2004,Perempuan,Lagi cari kerja,1 - 3jt,4.25,1.75,1.0,3.5,1.2
+47,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,3.0,3.0,1.75,4.25,1.2
+48,2001 - 2004,Perempuan,Pelajar / mahasiswa,3 - 5jt,4.0,4.0,4.0,4.0,4.0
+49,2001 - 2004,Laki - laki,Pelajar / mahasiswa,Diatas 5jt,4.75,1.25,1.0,4.0,1.8
+50,1997 - 2000,Laki - laki,karyawan full time,3 - 5jt,3.75,1.75,1.0,3.25,1.4
+51,2001 - 2004,Perempuan,Lagi cari kerja,1 - 3jt,4.5,3.75,1.0,4.25,3.2
+52,2001 - 2004,Perempuan,Pelajar / mahasiswa,3 - 5jt,4.5,1.75,1.5,3.25,2.0
+53,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.75,1.75,1.0,4.5,3.0
+54,2001 - 2004,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,4.75,2.0,1.0,3.25,2.0
+55,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.75,2.0,1.0,4.5,2.8
+56,2001 - 2004,Laki - laki,Lagi cari kerja,Di bawah 1jt,4.25,2.25,1.0,5.0,4.2
+57,2001 - 2004,Perempuan,karyawan full time,3 - 5jt,4.0,2.5,1.0,4.25,2.8
+58,2001 - 2004,Perempuan,karyawan full time,Di bawah 1jt,4.5,2.75,1.0,3.0,3.0
+59,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,3.0,3.75,4.25,2.25,3.6
+60,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,2.25,3.5,3.75,2.25,3.8
+61,2001 - 2004,Perempuan,karyawan full time,3 - 5jt,2.0,4.0,3.5,2.75,3.8
+62,2005 - 2008,Laki - laki,Pelajar / mahasiswa,1 - 3jt,4.0,3.5,2.25,3.25,2.4
+63,1997 - 2000,Laki - laki,karyawan full time,3 - 5jt,4.0,2.0,3.5,3.75,3.4
+64,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,2.0,4.0,2.5,3.5,3.4
+65,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,3.25,2.25,2.5,2.75,3.4
+66,2005 - 2008,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,1.75,3.0,3.0,2.5,3.6
+67,1997 - 2000,Laki - laki,Lagi cari kerja,3 - 5jt,3.5,2.0,3.25,3.25,2.4
+68,2001 - 2004,Laki - laki,karyawan full time,Diatas 5jt,3.75,3.0,2.75,4.5,2.4
+69,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,4.5,2.25,3.0,3.75,2.6
+70,1997 - 2000,Laki - laki,Lagi cari kerja,1 - 3jt,2.25,3.75,3.0,2.25,3.6
+71,1997 - 2000,Laki - laki,Lagi cari kerja,1 - 3jt,2.25,2.75,3.25,2.25,3.8
+72,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,2.5,3.75,2.25,2.75,3.6
+73,2005 - 2008,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,2.5,3.5,4.0,3.0,3.8
+74,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,2.5,3.75,2.5,2.25,3.8
+75,2005 - 2008,Perempuan,Freelance,1 - 3jt,2.5,3.75,3.5,2.0,3.2
+76,2005 - 2008,Perempuan,Lagi cari kerja,1 - 3jt,2.25,3.75,4.0,2.5,3.6
+77,2005 - 2008,Perempuan,Pelajar / mahasiswa,3 - 5jt,4.5,2.5,2.75,4.0,2.8
+78,2005 - 2008,Perempuan,Lagi cari kerja,1 - 3jt,3.5,3.5,2.5,4.0,2.6
+79,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,4.25,3.5,3.0,3.5,2.8
+80,2005 - 2008,Perempuan,Lagi cari kerja,Diatas 5jt,2.5,3.5,4.25,2.5,4.0
+81,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,4.0,3.5,2.75,3.0,3.6
+82,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,3.75,3.25,3.0,3.75,3.6
+83,2005 - 2008,Laki - laki,Lagi cari kerja,Di bawah 1jt,2.0,3.75,2.5,1.75,3.8
+84,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.5,2.75,2.5,3.5,3.6
+85,2005 - 2008,Laki - laki,Lagi cari kerja,Di bawah 1jt,2.25,4.25,3.5,2.5,3.4
+86,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.5,3.5,2.25,3.75,2.8
+87,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,2.5,3.75,3.25,2.25,3.6
+88,1997 - 2000,Perempuan,karyawan full time,3 - 5jt,2.5,2.5,3.75,2.75,3.8
+89,2005 - 2008,Laki - laki,Lagi cari kerja,Di bawah 1jt,3.75,2.25,2.25,3.5,2.8
+90,1997 - 2000,Laki - laki,Lagi cari kerja,1 - 3jt,3.75,3.25,3.0,3.75,3.0
+91,1997 - 2000,Perempuan,Lagi cari kerja,1 - 3jt,2.5,3.75,4.0,2.25,4.2
+92,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.75,3.75,3.25,3.5,4.0
+93,1997 - 2000,Laki - laki,karyawan full time,3 - 5jt,2.25,3.75,3.75,2.25,3.6
+94,2005 - 2008,Perempuan,Freelance,1 - 3jt,2.25,3.5,3.75,2.5,4.0
+95,1997 - 2000,Perempuan,karyawan full time,3 - 5jt,2.0,4.0,3.5,2.25,4.2
+96,1997 - 2000,Perempuan,karyawan full time,Diatas 5jt,3.75,3.5,2.25,3.5,2.4
+97,2001 - 2004,Laki - laki,karyawan full time,3 - 5jt,4.5,2.5,2.5,3.25,1.6
+98,2005 - 2008,Perempuan,Freelance,3 - 5jt,2.0,3.75,4.0,2.5,4.6
+99,1997 - 2000,Perempuan,Freelance,1 - 3jt,3.5,2.75,3.0,3.75,2.4
+100,1997 - 2000,Perempuan,Lagi cari kerja,1 - 3jt,1.75,3.5,3.75,2.0,3.8
+101,2005 - 2008,Laki - laki,Pelajar / mahasiswa,1 - 3jt,2.25,3.75,3.0,2.0,4.2
+102,2005 - 2008,Perempuan,Freelance,3 - 5jt,2.25,4.25,3.75,2.0,3.8
+103,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,3.75,2.5,2.75,4.0,3.4
+104,1997 - 2000,Perempuan,karyawan full time,3 - 5jt,2.5,3.75,3.75,2.25,4.0
+105,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,3.5,3.0,2.25,3.75,3.8
+106,2001 - 2004,Perempuan,Pelajar / mahasiswa,1 - 3jt,4.75,1.5,1.5,4.5,2.0
+107,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,4.5,1.75,1.0,3.0,1.4
+108,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,5.0,1.5,1.0,2.75,2.0
+109,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,2.75,1.5,1.0,5.0,1.8
+110,2001 - 2004,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,3.0,3.0,3.0,3.0,3.0
+111,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,3.5,3.25,2.0,3.5,2.2
+112,2001 - 2004,Perempuan,karyawan full time,3 - 5jt,4.25,1.0,1.25,3.75,3.2
+113,2005 - 2008,Perempuan,karyawan full time,Diatas 5jt,3.5,1.25,1.0,4.5,1.4
+114,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,3.5,3.25,1.0,3.25,2.2
+115,2005 - 2008,Perempuan,Pelajar / mahasiswa,1 - 3jt,3.25,3.0,1.0,3.25,1.0
+116,2005 - 2008,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,4.25,2.0,1.0,5.0,2.0
+117,2001 - 2004,Perempuan,karyawan full time,Diatas 5jt,4.75,4.0,1.5,3.75,2.0
+118,2001 - 2004,Perempuan,karyawan full time,1 - 3jt,3.0,2.5,2.0,3.5,2.6
+119,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,2.0,4.0,4.0,2.25,4.4
+120,1997 - 2000,Perempuan,Freelance,3 - 5jt,1.5,4.0,4.0,2.0,4.6
+121,1997 - 2000,Laki - laki,karyawan full time,Diatas 5jt,2.0,3.75,4.25,2.25,5.0
+122,2005 - 2008,Perempuan,Pelajar / mahasiswa,Di bawah 1jt,4.0,3.0,3.0,3.5,3.2
+123,2005 - 2008,Laki - laki,Pelajar / mahasiswa,1 - 3jt,3.75,4.0,3.25,3.25,3.6
